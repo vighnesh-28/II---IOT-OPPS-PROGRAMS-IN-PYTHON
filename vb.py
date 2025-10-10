@@ -10,10 +10,10 @@ class rect:
         return self.L *self.B
 
 #driver code
-L,B=int(input("enter L,B"))
 
 t=rect(6,5)
 
 a=t.arearect()
 
 print("area of rect",a)
+
